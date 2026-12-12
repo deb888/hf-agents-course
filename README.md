@@ -61,13 +61,16 @@ Hugging Face returned:
 > 403 Forbidden: This authentication method does not have sufficient
 > permissions to call Inference Providers on behalf of user Brucedeb88.
 
-To run the real agent, create a token with the "Make calls to Inference
-Providers" permission and set it as `HF_TOKEN`. The first attempt also hit
-`Cannot select auto-router when using non-Hugging Face API key` because the
-stored credential reaches the agent through a surrogate token, which
-`huggingface_hub` does not recognise as a Hugging Face key; passing the
-explicit provider `hf-inference` got past that step and then hit the 403
-above. Full details are in [unit1-study-notes.md](unit1-study-notes.md).
+Update later the same day: a Full Access token `alfred-full` was created and
+saved to the local Hugging Face Hub login (verified with `whoami` as
+Brucedeb88). Auth now passes, but Inference Providers returns **402 Payment
+Required** — "Purchase pre-paid credits to continue using Inference Providers.
+Alternatively, subscribe to PRO to get monthly included credits." The default
+model also returned "not supported by any provider you have enabled", and
+`Qwen/Qwen2.5-72B-Instruct` returned the 402. So the real smolagents agent
+needs paid Inference credits or a PRO subscription, not just a token with
+the right permission. Full details are in
+[unit1-study-notes.md](unit1-study-notes.md).
 
 ## Repo layout
 
