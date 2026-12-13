@@ -1,3 +1,15 @@
+---
+title: Unit4 GAIA Agent
+emoji: 🤖
+colorFrom: blue
+colorTo: purple
+sdk: gradio
+sdk_version: 5.15.0
+app_file: app.py
+pinned: false
+hf_oauth: true
+---
+
 # GAIA Agent — Unit 4 Final Hands-On
 
 Hugging Face AI Agents Course, Unit 4 final assignment: **GAIA benchmark**.
