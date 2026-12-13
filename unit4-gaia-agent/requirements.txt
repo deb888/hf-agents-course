@@ -1,0 +1,11 @@
+smolagents
+ddgs
+requests
+pandas
+openpyxl
+pytest
+gradio
+# Local audio transcription (no paid inference). av==13.0.0: newer av (19.x)
+# removed the metadata_errors kwarg faster-whisper passes to av.open.
+faster-whisper
+av==13.0.0
