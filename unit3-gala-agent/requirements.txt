@@ -1,0 +1,7 @@
+smolagents
+datasets
+rank_bm25
+gradio
+huggingface_hub
+pytest
+ddgs
